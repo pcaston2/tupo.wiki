@@ -5,10 +5,10 @@ This is the primary [[phase]]. It drives the [[simulator]].
 
 for (turn = 1 to 50)
 
-[[TurnStart]]
+[[Turn Start]]
 
-[[ProcessBGEs]]
+[[Process BGEs]]
 
-[[ProcessCards]]
+[[Process Cards]]
 
 end turn
