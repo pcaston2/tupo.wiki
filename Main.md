@@ -1,5 +1,5 @@
 #Main
-This is the primary [[phase]]. It drives the [[simulation]].
+This is the primary [[phase]]. It drives the [[simulator]].
 
 [[Initialize]]
 
