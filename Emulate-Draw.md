@@ -18,30 +18,30 @@ The second map contains values to find and replace after a particular value has 
     2<6 4 8 5 7 5 1 3
     Map:
     ! ! ! ! 9 ! ! ! !
-   Note: When we see two being evaluated to swap in the first position, we check the map and see two should now be five. The remaining elements update any twos to fives.
+    Note: When we see two being evaluated to swap in the first position, we check the map and see two should now be five. The remaining elements update any twos to fives.
 
     2 4<6 8 5 7 5 1 3
 
-   2-4 6-8 5 7 5 1 3
-   Note: There are now two concurrent swaps occurring
+    2-4 6-8 5 7 5 1 3
+    Note: There are now two concurrent swaps occurring
 
-   2 4-6 5<8 7 9 1 3
-   Map:
-   ! ! ! ! ! ! ! ! !
-   Note: The map is now complete, the numbers just need to be sorted
+    2 4-6 5<8 7 9 1 3
+    Map:
+    ! ! ! ! ! ! ! ! !
+    Note: The map is now complete, the numbers just need to be sorted
 
-   2 4 5<6 7<8 9 1 3
+    2 4 5<6 7<8 9 1 3
 
-   2 4 5 6-7 8-9 1 3
+    2 4 5 6-7 8-9 1 3
 
-   2 4 5 6 7-8 1<9 3
+    2 4 5 6 7-8 1<9 3
 
-   2 4 5 6 7 1<8 3<9
+    2 4 5 6 7 1<8 3<9
 
-   2 4 5 6 7 1 3<8 9
+    2 4 5 6 7 1 3<8 9
 
-   2 4 5 6 7 1 3 8-9
+    2 4 5 6 7 1 3 8-9
 
-   2 4 5 6 7 1 3 8 9
-   Note: Emulated draw is complete, note that 2, 5 and 9 are all the same card
+    2 4 5 6 7 1 3 8 9
+    Note: Emulated draw is complete, note that 2, 5 and 9 are all the same card
     
