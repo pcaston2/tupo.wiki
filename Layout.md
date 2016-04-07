@@ -6,8 +6,8 @@ All units are arranged in an array.
 
 The array is split into two, dividing the battle into two fields.
 
-The commander is in the first array slot.
+The [[commander]] is in the first array slot.
 
-The assault cards are positioned after the commander, in the order that they would activate.
+The [[assault]] [[units|unit]] are positioned after the commander, in the order that they would activate.
 
-The structures are arranged in reverse order at the end of the field.
+The [[structures|structure]] are arranged in reverse order at the end of the field.
