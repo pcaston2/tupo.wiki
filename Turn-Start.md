@@ -8,5 +8,4 @@ Both Fields:
 Current Field:
 * [[Decrement Cooldown]]
 * [[Trigger Valor]]
-* 
 
