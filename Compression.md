@@ -6,5 +6,5 @@ The purpose of this is so that when a card attacks, it can check to see if an as
 
 An example:
 
-    C F A A - - - S S
-    0 0 1 5 - - - 3 7
+    C A A - - - S S
+    0 1 5 - - - 3 7
