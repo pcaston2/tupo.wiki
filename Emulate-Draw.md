@@ -10,6 +10,7 @@ The second map contains values to find and replace after a particular value has 
     1 2 3 4 2 6 7 8 2
     Map:
     ! 5 ! ! 9 ! ! ! !
+    Note: Two appears multiple times. This is because, although the card at 2 is supposed to be in positions two, five, and nine ideally, we can't account for which order they will appear. They will be updated using the remap as they are selected. Each iteration, first the current item is checked to see if it is re-mapped, then it is swapped.
 
     We randomize the order and get:
     6 2 4 8 2 7 2 1 3
