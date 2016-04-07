@@ -11,4 +11,7 @@ for (turn = 1 to 50)
 
 [[Process Cards]]
 
+[[End Turn]]
+
+[[Swap Fields]]
 end turn
