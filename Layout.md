@@ -2,12 +2,4 @@
 
 The layout of the [[simulator]] is designed to eliminate the need to have a deck and hand. This format works better for parallel computing.
 
-All units are arranged in an array.
-
-The array is split into two, dividing the battle into two fields.
-
-The [[commander]] is in the first array slot.
-
-The [[assault]] [[units|unit]] are positioned after the commander, in the order that they would activate.
-
-The [[structures|structure]] are arranged in reverse order at the end of the field.
+The [[units|unit]] remain in the original order they were delivered by the the host. A separate array manages the arrangements of the units, such as the [[shuffling|shuffle]], [[drawing|emulated drawing]], [[deflation]] and [[random selection]]. These are two dimensional arrays (2 BY the length of the [[field]]) referred to as [[maps|map]] in this system. The first row relates to the units by their field column, and the second row is the number to sort by.
