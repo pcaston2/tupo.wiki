@@ -1,0 +1,6 @@
+[[Simulator]]
+* [[Main]]
+  * [[Turn Start]]
+  * [[Process BGEs]]
+  * [[Process Cards]]
+  * [[End Turn]]
