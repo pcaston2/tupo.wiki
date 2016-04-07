@@ -9,6 +9,39 @@ The second map contains values to find and replace after a particular value has 
     Cards with IDs (the IDs are in the order they wish to be ordered in, for convenience):
     1 2 3 4 2 8 6 7 2
     Map:
-    - 5 - - 9 - - - -
+    ! 5 ! ! 9 ! ! ! !
 
+    We randomize the order and get:
+    6 2 4 8 2 7 2 1 3
+
+    *Note: we must check the first element to see if it has a remap, and then apply it.
+    2<6 4 8 5 7 5 1 3
+    Map:
+    ! ! ! ! 9 ! ! ! !
+   Note: When we see two being evaluated to swap in the first position, we check the map and see two should now be five. The remaining elements update any twos to fives.
+
+    2 4<6 8 5 7 5 1 3
+
+   2-4 6-8 5 7 5 1 3
+   Note: There are now two concurrent swaps occurring
+
+   2 4-6 5<8 7 9 1 3
+   Map:
+   ! ! ! ! ! ! ! ! !
+   Note: The map is now complete, the numbers just need to be sorted
+
+   2 4 5<6 7<8 9 1 3
+
+   2 4 5 6-7 8-9 1 3
+
+   2 4 5 6 7-8 1<9 3
+
+   2 4 5 6 7 1<8 3<9
+
+   2 4 5 6 7 1 3<8 9
+
+   2 4 5 6 7 1 3 8-9
+
+   2 4 5 6 7 1 3 8 9
+   Note: Emulated draw is complete, note that 2, 5 and 9 are all the same card
     
