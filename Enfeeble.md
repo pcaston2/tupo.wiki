@@ -4,5 +4,5 @@
 |-----|--------|
 |Type|[[Active Skill]]|
 |Applies|[[Enfeebled]]|
-|Targets|[[Enemy Assault]]|
+|Targets|[[Enemy]] [[Assault]]|
 |Related Skills|[[Jammed]], [[Payback]]|
