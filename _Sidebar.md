@@ -1,6 +1,6 @@
 [[Simulator]]
 * [[Main]]
-  * [[Turn Start]]
+  * [[Start Turn]]
     * [[Compression]]
     * [[Decrement Cooldown]]
     * [[Trigger Valor]]
