@@ -2,5 +2,5 @@
 |-----|--------|
 |Type|[[Damage Modifier]]:[[Increase]]|
 |Applied By|[[Enfeeble]]|
-|Duration|[[End of Enemy Turn|End of Turn#Enemy]]|
+|Duration|[[End of Enemy Turn|End Turn#Enemy]]|
 |Related Skills|[[Attack]], [[Strike]], [[Mortar]], [[Poison]], [[Counter]]|
