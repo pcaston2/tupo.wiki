@@ -1,12 +1,12 @@
-#Turn Start
+#Start Turn
 
 This occurs at the start of the player's new turn.
 
-##Ally:
+##Ally
 * [[Decrement Cooldown]]
 * [[Trigger Valor]]
 
-##Enemy:
+##Enemy
 
-##Both:
+##Both
 * [[Compression]]
