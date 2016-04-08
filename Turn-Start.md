@@ -2,10 +2,11 @@
 
 This occurs at the start of the player's new turn.
 
-Both Fields:
-* [[Compression]]
-
-Current Field:
+##Ally:
 * [[Decrement Cooldown]]
 * [[Trigger Valor]]
 
+##Enemy:
+
+##Both:
+* [[Compression]]
