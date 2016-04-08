@@ -3,8 +3,9 @@
 |Skill|Enhance|
 |-----|--------|
 |Type|[[Active Skill]]|
-|Targets|[[Allied|Ally]] [[Assault]] (See [[Targets|Enhance#Targets]] for detailed information|
+|Targets|[[Allied|Ally]] [[Assault]] (See [[Targets|Enhance#Targets]] for detailed information)|
 
-Increases a skill's value, provided the assault already has that skill.
+Increases a skill's amount, provided the assault already has that skill.
 
 ##Targets
+If the enhanced skill cannot be used, either because the [[unit]] is on [[cooldown]] or the unit is [[jammed]], it will not be targeted by enhance.
