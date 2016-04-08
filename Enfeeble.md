@@ -6,4 +6,4 @@
 |Applies|[[Enfeebled]]|
 |Targets|[[Enemy Assault]]|
 |Duration|[[End of Enemy Turn]]|
-|Related Skills|[[Strike]], [[Mortar]], [[Poison]], [[Counter]], [[Payback]]|
+|Related Skills|[[Strike]], [[Mortar]], [[Poison]], [[Counter]], [[Jammed]], [[Payback]]|
