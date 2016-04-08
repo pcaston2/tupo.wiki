@@ -3,6 +3,6 @@
 |Skill|Mend|
 |-----|--------|
 |Type|[[Active Skill]]|
-|Related Skills|[[Jam]], [[Inhibited]], [[Overloaded]]|
+|Related Skills|[[Jammed]], [[Inhibited]], [[Overloaded]]|
 
 Applies a heal on adjacent units.
