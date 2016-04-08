@@ -5,9 +5,9 @@
   * [[Process Units]]
   * [[End Turn]]
 [[Skills|Skill]]
-* [[Active Skills|ActiveSkill]]
-  * Enfeeble
-  * Enhance
+* [[Active Skills|Active Skill]]
+  * [[Enfeeble]]
+  * [[Enhance]]
   * Evolve
   * Heal
   * Jam
@@ -23,12 +23,26 @@
     * Sunder
   * Damage Modifier
     * Mitigation
-      * Armor
-Avenge
-Corrosive
-Counter
-Evade
-Payback
+      * [[Armor]]
+      * [[Protected]]
+    * [[Penetration]]
+    * [[Increase]]
+      * [[Enfeebled]]
+    * [[Decrease]]
+      * [[Corroded]]
+   * [[Triggered]]
+     * [[Skill|Skill Trigger]]
+       * [[Evade]]
+       * [[Payback]]
+     * [[Attack|Attack Trigger]]
+       * [[Corroding]]
+     * [[Damage|Damage Trigger]]
+       * [[Corrosive]]
+       * [[Counter]]
+     * [[Death Trigger]]
+       * [[Avenge]]
+     * [[Play Trigger]]
+
 Refresh
 Wall
 Legion
