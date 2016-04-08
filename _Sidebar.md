@@ -8,26 +8,29 @@
 * [[Active Skills|Active Skill]]
   * [[Enfeeble]]
   * [[Enhance]]
-  * Evolve
-  * Heal
-  * Jam
-  * Mend
-  * Overload
-  * Protect
-  * Rally
-  * Rush
-  * Siege
-    * Mortar
-  * Strike
-  * Weaken
-    * Sunder
+  * [[Evolve]]
+  * [[Heal]]
+  * [[Jam]]
+  * [[Mend]]
+  * [[Overload]]
+  * [[Protect]]
+  * [[Rally]]
+  * [[Rush]]
+  * [[Siege]]
+    * [[Mortar]]
+  * [[Strike]]
+  * [[Weaken]]
+    * [[Sunder]]
   * Damage Modifier
     * Mitigation
       * [[Armor]]
       * [[Protected]]
     * [[Penetration]]
+      * [[Pierce]]
+      * [[Rupture]]
     * [[Increase]]
       * [[Enfeebled]]
+      * [[Legion]]
     * [[Decrease]]
       * [[Corroded]]
    * [[Triggered]]
@@ -36,24 +39,29 @@
        * [[Payback]]
      * [[Attack|Attack Trigger]]
        * [[Corroding]]
+       * [[Wall]]
+       * [[Swipe]]
+       * [[Venom]]
      * [[Damage|Damage Trigger]]
        * [[Corrosive]]
        * [[Counter]]
+       * [[Berserk]]
+       * [[Inhibit]]
+       * [[Leech]]
+       * [[Poison]]
      * [[Death Trigger]]
        * [[Avenge]]
+     * [[Turn Start]]
+       * [[Valor]]
      * [[Play Trigger]]
-
-Refresh
-Wall
-Legion
-Pierce
-Rupture
-Swipe
-Venom
-Berserk
-Inhibit
-Leech
-Poison
-Allegiance
-Flurry
-Valor
+       * [[Allegiance]]
+     * [[Turn End]]
+       * [[Refresh]]
+       * [[Poisoned]]
+    * [[Unit Turn Start]]
+      * [[Jammed]]
+    * [[Unit Turn End]]
+       * [[Flurry]]
+  * [[Status]]
+    * [[Jammed]]
+    * [[Overloaded]]
