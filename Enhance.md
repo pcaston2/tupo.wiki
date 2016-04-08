@@ -4,6 +4,7 @@
 |-----|--------|
 |Type|[[Active Skill]]|
 |Targets|[[Allied|Ally]] [[Assault]] (See [[Targets|Enhance#Targets]] for detailed information)|
+|Related Skills|Many|
 
 Increases a skill's amount, provided the assault already has that skill.
 
