@@ -11,4 +11,4 @@ Jamming is applied when [[jam]] is used successfully and prohibits the jamming c
 A [[unit]] which has jamming cannot use jam.
 
 ##Duration
-At the [[start of the allies turn|Turn Start#Ally]], the jamming value is [["decremented"]].
+At the [[start of the allies turn|Turn Start#Ally]], the [["decrement"]] the jamming value.
