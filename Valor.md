@@ -9,4 +9,4 @@ At the start of a turn, if a card has valor, it will increase it's attack if the
 
 Regardless of whether valor succeeds, the skill is removed after being triggered and is not re-gained at [[end of turn|Turn End]].
 
-If a card becomes active by [[Rush]] it triggers [[Valor]] immediately.
+If a card becomes active by [[Rush]] it triggers valor immediately.
