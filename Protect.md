@@ -4,5 +4,5 @@
 |-----|--------|
 |Type|[[Active Skill]]|
 |Applies|[[Protected]]|
-[Targets|[[Allied|Ally]] [[Assault]]|
+|Targets|[[Allied|Ally]] [[Assault]]|
 |Related Skills|[[Protected]], [[Overloaded]], [[Inhibited]]|
