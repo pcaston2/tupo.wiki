@@ -7,4 +7,4 @@
 |Duration|[[End of Turn|End Turn#Ally]]|
 |Related Skills||
 
-Overloaded cards cannot be [[Evaded]] or [[Inhibited]] and ignore [[Protected]].
+Overloaded cards cannot have their active skills [[Evaded|Evade]] or [[Inhibited]] and ignore [[Protected]].
