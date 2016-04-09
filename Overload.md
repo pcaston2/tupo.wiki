@@ -4,7 +4,7 @@
 |-----|--------|
 |Type|[[Active Skill]]|
 |Applies|[[Overloaded]]|
-|Targets|[[Allied|Ally]] [[Assault]] (See [[Overload#Targets]] for more information]]|
+|Targets|[[Allied|Ally]] [[Assault]] (See [[Targets|Overload#Targets]] for more information]]|
 |Duration|[[End of Turn|End Turn#Ally]]|
 |Related Skills|[[Overloaded]],[[Jammed]]|
 
