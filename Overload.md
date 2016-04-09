@@ -4,11 +4,9 @@
 |-----|--------|
 |Type|[[Active Skill]]|
 |Applies|[[Overloaded]]|
+|Targets|[[Allied|Ally]] [[Assault]] (See [[Overload#Targets]] for more information]]|
 |Duration|[[End of Turn|End Turn#Ally]]|
 |Related Skills|[[Overloaded]],[[Jammed]]|
 
-Jamming is applied when [[jam]] is used successfully and prohibits the jamming card from using it again for a duration equal to the skills cooldown length.
-A [[unit]] which has jamming cannot use jam.
-
-##Duration
-At the [[start of the allies turn|Turn Start#Ally]], the [["decrement"]] the jamming value.
+##Targets
+Overload targets allied assaults which have [[Enfeeble]], [[Jam]], [[Siege]], [[Strike]] and [[Weaken]] as well as [[Heal]], [[Protect]] and [[Rally]] if an allied assault is [[Inhibited]].
