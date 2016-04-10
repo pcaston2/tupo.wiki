@@ -7,6 +7,7 @@
   * [[Process BGEs]]
   * [[Process Units]]
   * [[End Turn]]
+    * [[Reset Skills]]
 
 [[Skills|Skill]]
 * [[Enfeeble]]
