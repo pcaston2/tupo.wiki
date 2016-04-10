@@ -53,3 +53,4 @@
 * [[Valor]]
 * [[Allegiance]]
 * [[Flurry]]
+  * [[Flurried]]
