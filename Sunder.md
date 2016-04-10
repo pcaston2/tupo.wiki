@@ -3,6 +3,6 @@
 |Skill|Sunder|
 |-----|--------|
 |Type|[[Active Skill]]|
-|Applies|[[Sunder]]|, [[Damage Modifier]]:[[Decrease]]]
-|Targets|[[Allied|Ally]] [[Assault]]|
-|Related Skills|[[Protected]], [[Overloaded]], [[Inhibited]]|
+|Applies|[[Sundered]]|, [[Damage Modifier]]:[[Decrease]]]
+|Targets|[[Enemy]] [[Assault]]|
+|Related Skills|[[Jammed]], [[Weaken]], [[Payback]]|
