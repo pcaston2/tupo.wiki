@@ -2,7 +2,7 @@
 
 |Skill|Pierce|
 |-----|--------|
-|Evolves To|Rupture|
+|Evolves To|[[Rupture]]|
 |Type|[[Damage Modifier]]:[[Penetration]]|
 |Related Skills|[[Protected]], [[Armor]]|
 
