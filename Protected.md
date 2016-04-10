@@ -5,4 +5,4 @@
 |Type|[[Damage Modifier]]:[[Mitigation]]|
 |Applied By|[[Protect]]|
 |Targets||
-|Related Skills|[[Protected]], [[Overloaded]], [[Inhibited]]|
+|Related Skills|[[Protect]], [[Strike]], [[Mortar]], [[Attack]]|
