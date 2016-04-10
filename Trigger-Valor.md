@@ -1,5 +1,5 @@
 #Trigger Valor
 
-If a [[unit]] has [[valor]], then valor is activated.
+If a [[unit]] with [[Valor]] activates and is not [[Jammed]] or [[Sundered]], activate Valor.
 
 Note: This occurs after [[compression]].
