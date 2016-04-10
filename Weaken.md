@@ -9,3 +9,5 @@
 |Related Skills|[[Overloaded]], [[Evade]], [[Payback]]|
 
 Weaken stacks.
+
+Weakened units have their attack reduced, but cannot be reduced to a negative value.
