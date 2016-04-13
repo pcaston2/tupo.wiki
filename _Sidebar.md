@@ -6,9 +6,6 @@
     * [[Trigger Valor]]
   * [[Process BGEs]]
   * [[Process Units]]
-    * [[Process Commander]]
-    * [[Process Structures]]
-    * [[Process Assaults]]
   * [[End Turn]]
     * [[Reset Skills]]
 
