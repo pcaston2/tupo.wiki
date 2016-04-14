@@ -56,3 +56,5 @@
 * [[Allegiance]]
 * [[Flurry]]
   * [[Flurried]]
+* [[Enrage]]
+  * [[Enraged]]
