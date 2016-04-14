@@ -12,5 +12,5 @@ A [[unit]] has a state, which details information about it.
 |[[Current Health]]|The current health of the unit|
 |[[Faction]]|The faction of the unit|
 |[[Type]]|Which type of unit it is|
-|[[Play Order]]|The priority in which the unit would like to be played]]|
+|[[Play Order]]|The priority in which the unit would like to be played|
 |[[Drawn]]|A boolean indicating whether this card is to be drawn, or is already in hand or in play|
