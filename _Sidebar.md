@@ -10,6 +10,8 @@
   * [[End Turn]]
     * [[Reset Skills]]
 
+[[Maps|Map]]
+
 [[Skills|Skill]]
 * [[Enfeeble]]
       * [[Enfeebled]]
