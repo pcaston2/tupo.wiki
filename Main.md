@@ -5,7 +5,8 @@ This is the primary [[phase]]. It drives the [[simulator]].
 
 for (turn = 1 to 25)
 
-  for (swap = 0 to 1)
+for (swap = 0 to 1)
+
   * [[Turn Start]]
 
   * [[Process BGEs]]
@@ -16,6 +17,6 @@ for (turn = 1 to 25)
 
   * [[Swap Fields]]
 
-  end swap
+end swap
 
 end turn
