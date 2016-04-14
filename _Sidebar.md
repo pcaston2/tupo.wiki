@@ -1,5 +1,6 @@
 [[Simulator]]
 * [[Main]]
+  * [[Initialize]]
   * [[Start Turn]]
     * [[Compression]]
     * [[Decrement Cooldown]]
