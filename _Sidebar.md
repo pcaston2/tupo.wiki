@@ -15,6 +15,8 @@
 
 [[Maps|Map]]
 
+[[Units|Unit]]
+
 [[Skills|Skill]]
 * [[Enfeeble]]
       * [[Enfeebled]]
