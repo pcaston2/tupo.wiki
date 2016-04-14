@@ -4,6 +4,7 @@ This is the primary [[phase]]. It drives the [[simulator]].
 [[Initialize]]
 
 for (turn = 1 to 25)
+
   for (swap = 0 to 1)
   * [[Turn Start]]
 
@@ -16,4 +17,5 @@ for (turn = 1 to 25)
   * [[Swap Fields]]
 
   end swap
+
 end turn
