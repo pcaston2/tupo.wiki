@@ -3,7 +3,7 @@
 The example is a state on the host which needs to be passed to the device and properly configured there for accurate play.
 
 |ID|Card|Type|Priority|Played State|Alive|
-|--|----|----|--------|------------|-----|
+|----|----|----|--------|------------|-----|
 |0|Barracus|Commander|0|Turn 0|Yes|
 |1|Lightning Cannon|Fortress|
 |2|Corrosive Spore|Fortress|
