@@ -5,14 +5,14 @@ The example is a state on the host which needs to be passed to the device and pr
 |ID|Card|Type|Priority|Played State|Alive|
 |----|----|----|--------|------------|-----|
 |0|Barracus|Commander|0|Turn 0|Yes|
-|1|Lightning Cannon|Fortress|
-|2|Corrosive Spore|Fortress|
-|3|Chainslicer|Assault|
-|4|Tempest Keep|Structure|
-|5|Anvil|Assault|
-|6|Cyberpod|Assault|
-|7|Iron Maiden|Assault|
+|1|Lightning Cannon|Fortress||Turn 0|No|
+|2|Corrosive Spore|Fortress|1|Turn 0|Yes|
+|3|Chainslicer|Assault|2|Turn 1|Yes|
+|4|Tempest Keep|Structure|3|Turn 3|Yes|
+|5|Anvil|Assault|4|Turn 5|Yes|
+|6|Cyberpod|Assault|5|Turn 7|Yes|
+|7|Iron Maiden|Assault|6|
 |8|Lead Dozer|Assault|
 |9|Chainslicer|Assault|
 |10|Missile Silo|Structure|
-|11|Omega|Assault|
+|11|Chainslicer|Assault|
