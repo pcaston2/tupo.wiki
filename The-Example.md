@@ -14,5 +14,5 @@ The example is a state on the host which needs to be passed to the device and pr
 |7|Iron Maiden|Assault|6|Hand 2||
 |8|Lead Dozer|Assault|7|Hand 3||
 |9|Chainslicer|Assault|8|Deck||
-|10|Missile Silo|Structure|9||
-|11|Chainslicer|Assault|10||
+|10|Missile Silo|Structure|9|Deck||
+|11|Chainslicer|Assault|10|Deck||
