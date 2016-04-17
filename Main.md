@@ -8,7 +8,7 @@ for (turn = 1 to 50)
 
   * [[Process BGEs]]
 
-  * [[Process Cards]]
+  * [[Process Units]]
 
   * [[End Turn]]
 
