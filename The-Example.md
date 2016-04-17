@@ -19,7 +19,10 @@ The example is a state on the host which needs to be passed to the device and pr
 |12|Iron Maiden|Assault|10|Deck||
 |13|Chainslicer|Assault|9|Deck||
 
+Note: Some cards may have priorities marked for random prioritization. These prioritizations are chosen at random at this point, and then offset so as not to conflict with cards on the field with a strict order
+
 Here we see various cards in play already and some of them are dead. There are cards in hand and cards in the deck. Let's assume the deck is shuffled thusly:
+
 
 |ID|Card|Type|Priority|Played State|Alive|
 |----|----|----|--------|------------|-----|
@@ -31,7 +34,7 @@ Here we see various cards in play already and some of them are dead. There are c
 
 This can be accomplished with a [modern Fisher-Yates Shuffle](https://en.m.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) run in series. The host should offer the shuffle indexes in the field parameters. In this case if would be 9 through 13.
 
-After the shuffle, a series of exchanges must take place to simulate drawing. Here we process the range starting 3 spots back from the deck, in this case 6, and go until 13.
+After the shuffle, a series of exchanges must take place to simulate drawing. Here we process the range starting 3 spots back from the deck, in this case 6, and go until 13. The range is passed by the host, in the event that a different range (or no range) be required.
 
 Because there are duplicates the host will have provided a priority map:
 
@@ -102,4 +105,7 @@ Our new final layout would be:
 |10|Missile Silo|Structure|8|Turn 19|Yes|
 |12|Iron Maiden|Assault|10|Turn 21|Yes|
 |11|Judgement Nova|Assault|11|Turn 23|Yes|
+
+Now there are three re-arrangements that can be made throughout the game, two of which require a map; [[compression]], turn ordering and wall detection.
+
 
