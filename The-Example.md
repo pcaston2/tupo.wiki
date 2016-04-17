@@ -34,7 +34,7 @@ After the shuffle, a series of exchanges must take place to simulate drawing. He
 
 Because there are duplicates the host will have provided a priority map:
 |Old Priority|New Priority|
-|---|---|
+|----|----|
 |5|10|
 |6|9|
 
