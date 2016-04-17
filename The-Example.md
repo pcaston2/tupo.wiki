@@ -28,17 +28,20 @@ Here we see various cards in play already and some of them are dead. There are c
 |9|Chainslicer|Assault|6|Deck||
 |11|Judgement Nova|Assault|11|Deck||
 |10|Missile Silo|Structure|8|Deck||
+
 This can be accomplished with a [modern Fisher-Yates Shuffle](https://en.m.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) run in series. The host should offer the shuffle indexes in the field parameters. In this case if would be 9 through 13.
 
 After the shuffle, a series of exchanges must take place to simulate drawing. Here we process the range starting 3 spots back from the deck, in this case 6, and go until 13.
 
 Because there are duplicates the host will have provided a priority map:
+
 |Old Priority|New Priority|
 |----|----|
 |5|10|
 |6|9|
 
 And the host should pass the data like so:
+
 |ID|Card|Type|Priority|Played State|Alive|
 |----|----|----|--------|------------|-----|
 |6|Cyberpod|Assault|7|Hand||
@@ -67,6 +70,7 @@ Now the list is iterated over twice to emulate a draw, and on the first pass we 
 |11|Judgement Nova|Assault|11|Deck||
 
 And the second pass:
+
 |ID|Card|Type|Priority|Played State|Alive|
 |----|----|----|--------|------------|-----|
 |8|Lead Dozer|Assault|2|Hand||
@@ -77,3 +81,6 @@ And the second pass:
 |10|Missile Silo|Structure|8|Deck||
 |12|Iron Maiden|Assault|10|Deck||
 |11|Judgement Nova|Assault|11|Deck||
+
+Now the cards are in proper order for play, we can take the current turn from the host, which in this case is 7, and give each card it's turn ID based on 7 + thread ID - hand position (9-3=6). Now the cards know when they will activate.
+
