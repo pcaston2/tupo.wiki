@@ -35,9 +35,45 @@ After the shuffle, a series of exchanges must take place to simulate drawing. He
 Because there are duplicates the host will have provided a priority map:
 |Old Priority|New Priority|
 |---|---|
-|||
-|||
+|5|10|
+|6|9|
+
+And the host should pass the data like so:
+|ID|Card|Type|Priority|Played State|Alive|
+|----|----|----|--------|------------|-----|
+|6|Cyberpod|Assault|7|Hand||
+|7|Iron Maiden|Assault|5|Hand||
+|8|Lead Dozer|Assault|2|Hand||
+|13|Chainslicer|Assault|6|Deck||
+|12|Iron Maiden|Assault|5|Deck||
+|9|Chainslicer|Assault|6|Deck||
+|11|Judgement Nova|Assault|11|Deck||
+|10|Missile Silo|Structure|8|Deck||
+
+Note that priority 9 and 10 no longer exist, and that duplicates for 5 and 6 exist.
+
+Now the list is iterated over twice to emulate a draw, and on the first pass we see:
 
 
+|ID|Card|Type|Priority|Played State|Alive|
+|----|----|----|--------|------------|-----|
+|6|Cyberpod|Assault|7|Hand||
+|8|Lead Dozer|Assault|2|Hand||
+|7|Iron Maiden|Assault|5|Hand||
+|13|Chainslicer|Assault|6|Deck||
+|9|Chainslicer|Assault|9|Deck||
+|12|Iron Maiden|Assault|10|Deck||
+|10|Missile Silo|Structure|8|Deck||
+|11|Judgement Nova|Assault|11|Deck||
 
-
+And the second pass:
+|ID|Card|Type|Priority|Played State|Alive|
+|----|----|----|--------|------------|-----|
+|8|Lead Dozer|Assault|2|Hand||
+|7|Iron Maiden|Assault|5|Hand||
+|13|Chainslicer|Assault|6|Deck||
+|6|Cyberpod|Assault|7|Hand||
+|9|Chainslicer|Assault|9|Deck||
+|10|Missile Silo|Structure|8|Deck||
+|12|Iron Maiden|Assault|10|Deck||
+|11|Judgement Nova|Assault|11|Deck||
