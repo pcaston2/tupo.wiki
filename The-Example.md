@@ -28,7 +28,16 @@ Here we see various cards in play already and some of them are dead. There are c
 |9|Chainslicer|Assault|6|Deck||
 |11|Judgement Nova|Assault|11|Deck||
 |10|Missile Silo|Structure|8|Deck||
-This can be accomplished with a [modern Fisher-Yates Shuffle](https://en.m.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) run in series.
+This can be accomplished with a [modern Fisher-Yates Shuffle](https://en.m.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) run in series. The host should offer the shuffle indexes in the field parameters. In this case if would be 9 through 13.
+
+After the shuffle, a series of exchanges must take place to simulate drawing. Here we process the range starting 3 spots back from the deck, in this case 6, and go until 13.
+
+Because there are duplicates the host will have provided a priority map:
+|Old Priority|New Priority|
+|---|---|
+|||
+|||
+
 
 
 
