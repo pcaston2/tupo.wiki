@@ -85,6 +85,7 @@ And the second pass:
 Now the cards are in proper order for play, we can take the current turn from the host, which in this case is 7, and give each card it's turn ID based on turn  + (thread ID - hand position * 2) . Now the cards know when they will activate.
 
 Our new final layout would be:
+
 |ID|Card|Type|Priority|Played State|Alive|
 |----|----|----|--------|------------|-----|
 |0|Barracus|Commander|0|Turn 0|Yes|
