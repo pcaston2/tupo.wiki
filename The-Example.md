@@ -28,4 +28,5 @@ Here we see various cards in play already and some of them are dead. There are c
 |9|Chainslicer|Assault|7|Deck||
 |11|Judgement Nova|Assault|9|Deck||
 |10|Missile Silo|Structure|8|Deck||
+This can be accomplished with a [modern Fisher-Yates Shuffle](https://en.m.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) run in series.
 
