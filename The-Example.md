@@ -15,5 +15,17 @@ The example is a state on the host which needs to be passed to the device and pr
 |8|Lead Dozer|Assault|6|Hand||
 |9|Chainslicer|Assault|7|Deck||
 |10|Missile Silo|Structure|8|Deck||
-|11|Chainslicer|Assault|9|Deck||
-|12|Judgement Nova|Assault|10|Deck||
+|11|Judgement Nova|Assault|9|Deck||
+|12|Iron Maiden|Assault|10|Deck||
+|13|Chainslicer|Assault|11|Deck||
+
+Here we see various cards in play already and some of them are dead. There are cards in hand and cards in the deck. Let's assume the deck is shuffled thusly:
+
+|ID|Card|Type|Priority|Played State|Alive|
+|----|----|----|--------|------------|-----|
+|13|Chainslicer|Assault|11|Deck||
+|12|Iron Maiden|Assault|10|Deck||
+|9|Chainslicer|Assault|7|Deck||
+|11|Judgement Nova|Assault|9|Deck||
+|10|Missile Silo|Structure|8|Deck||
+
