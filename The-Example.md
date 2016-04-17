@@ -82,5 +82,23 @@ And the second pass:
 |12|Iron Maiden|Assault|10|Deck||
 |11|Judgement Nova|Assault|11|Deck||
 
-Now the cards are in proper order for play, we can take the current turn from the host, which in this case is 7, and give each card it's turn ID based on 7 + thread ID - hand position (9-3=6). Now the cards know when they will activate.
+Now the cards are in proper order for play, we can take the current turn from the host, which in this case is 7, and give each card it's turn ID based on turn  + (thread ID - hand position * 2) . Now the cards know when they will activate.
+
+Our new final layout would be:
+|ID|Card|Type|Priority|Played State|Alive|
+|----|----|----|--------|------------|-----|
+|0|Barracus|Commander|0|Turn 0|Yes|
+|1|Lightning Cannon|Fortress|0|Turn 0|No|
+|2|Corrosive Spore|Fortress|0|Turn 0|Yes|
+|3|Chainslicer|Assault|3|Turn 1|Yes|
+|4|Tempest Keep|Structure|1|Turn 3|Yes|
+|5|Anvil|Assault|4|Turn 5|No|
+|8|Lead Dozer|Assault|2|Turn 7|Yes|
+|7|Iron Maiden|Assault|5|Turn 9|Yes|
+|13|Chainslicer|Assault|6|Turn 11|Yes|
+|6|Cyberpod|Assault|7|Turn 13|Yes|
+|9|Chainslicer|Assault|9|Turn 15|Yes|
+|10|Missile Silo|Structure|8|Turn 19|Yes|
+|12|Iron Maiden|Assault|10|Turn 21|Yes|
+|11|Judgement Nova|Assault|11|Turn 23|Yes|
 
