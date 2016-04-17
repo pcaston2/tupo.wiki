@@ -16,3 +16,4 @@ The example is a state on the host which needs to be passed to the device and pr
 |9|Chainslicer|Assault|7|Deck||
 |10|Missile Silo|Structure|8|Deck||
 |11|Chainslicer|Assault|9|Deck||
+|12|Judgement Nova|Assault|10|Deck||
