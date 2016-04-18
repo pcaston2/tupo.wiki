@@ -108,4 +108,16 @@ Our new final layout would be:
 
 Now there are three re-arrangements that can be made throughout the game, two of which require a map; [[compression]], turn ordering and wall detection.
 
+##Compression
 
+This is done to re-align the assaults so that they have a relative pair on the opposite side. It uses a [[map]] which is retained throughout combat.
+Units are sorted by living, then by assault, then by turn ID descending
+
+##Turn Ordering
+
+This is done once and retained in a map in order to determine the order in which units take their turns.
+Units are sorted by type (commander, structure, assault), then by turn ID
+
+##Wall Detection
+
+In order to find the latest wall, no map is required. Any unit which is a structure and has the wall skill will call the atomic max function, passing it's turn ID (if the turn ID does not exceed the current turn). Then, if the turn ID is equal to a unit's turn ID, it sets it's ID as the output. If that value has changed, there is a wall and it is used to compute the combat.
